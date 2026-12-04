@@ -1,0 +1,8 @@
+torch
+torchvision
+gradio==6.30.0
+pandas
+numpy
+scikit-learn
+joblib
+Pillow
